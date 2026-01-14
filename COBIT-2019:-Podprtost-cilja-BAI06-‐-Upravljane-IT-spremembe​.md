@@ -3,6 +3,7 @@
 **_(ocenjevanje, prioritizacija in odobritev zahtev za spremembe)_**
 
 Stopnja podpore v GitHubu: **DELNA**
+
 GitHub omogoča obravnavo zahtev preko issue‑jev, kjer se spremembe evidentirajo, razvrščajo z labeli, dodeljujejo odgovornim osebam in razporejajo v mejnike (Issues, Labels, Assignees, Milestones).
 Podpora je delna, saj GitHub ne omogoča formalnega procesa potrjevanja sprememb.
 
@@ -12,6 +13,7 @@ _**BAI06.02 - Manage emergency changes**_
 _**(upravljanje nujnih sprememb)**_
 
 Stopnja podpora v GitHubu: **VISOKA**
+
 GitHub omogoča označevanje nujnih sprememb z ustreznimi labeli (npr. nujno, visoka prioriteta) ter njihovo dokumentiranje. Zagotavlja tudi sledljivost in časovne zapise, zato to prakso podpira v veliki meri.
 
 
@@ -20,6 +22,7 @@ _**BAI06.03 - Track and report change status**_
 _**(spremljanje in poročanje o stanju sprememb)**_
 
 Stopnja podpore: **VISOKA**
+
 GitHub to prakso podpira zelo dobro saj "Project boards" omogočajo jasno spremljanje stanja sprememb, statusi težav in mejniki pa omogočajo poročanje o napredku in stanju sprememb.
 
 
@@ -28,6 +31,7 @@ _**BAI06.04 - Close and document the changes**_
 _**(zapiranje in dokumentiranje sprememb)**_
 
 Stopnja podpore: **VISOKA**
+
 GitHub učinkovito podpira zapiranje in dokumentiranje sprememb z zaprtjem issue‑jev, uporabo komentarjev in Wiki dokumentacije. Omogočeno je tudi spremljanje zgodovine sprememb in časovnih zapisov.
 
 
