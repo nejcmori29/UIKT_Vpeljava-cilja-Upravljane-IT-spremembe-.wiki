@@ -32,7 +32,7 @@ _**(zapiranje in dokumentiranje sprememb)**_
 
 Stopnja podpore: **VISOKA**
 
-_Razlaga: _GitHub učinkovito podpira zapiranje in dokumentiranje sprememb z zaprtjem issue‑jev, uporabo komentarjev in Wiki dokumentacije. Omogočeno je tudi spremljanje zgodovine sprememb in časovnih zapisov.
+Razlaga: GitHub učinkovito podpira zapiranje in dokumentiranje sprememb z zaprtjem issue‑jev, uporabo komentarjev in Wiki dokumentacije. Omogočeno je tudi spremljanje zgodovine sprememb in časovnih zapisov.
 
 
 
