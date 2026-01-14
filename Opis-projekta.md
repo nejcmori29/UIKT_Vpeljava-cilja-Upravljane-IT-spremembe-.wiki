@@ -7,7 +7,13 @@ Projekt predstavlja simulacijo nadgradnje obstoječe aplikacije za elektronsko o
 Nmane projekta je prikazati vodenje razvoja informacijskega sistmea, pri katerem se obstoječa funkcionalnost nadgradi z zahtevami varstva osebnih podatkov.
 
 **Opis obstoječega sistema**
-Sistem omogoča elektronsko vlaganje vlog, obravnavo vlog s strani uradnikov ter izdajo odločb. Trenutna rešitev tega ne pokriva (in vseh zahtev za GDPR).
+Aplikacija omogoča:
+- elektronska oddaja vlog,
+- obravnava vlog s strani pristojnih uradnikov,
+- shranjevanje osebnih podatkov in prilog,
+- izdajo odločb.
+
+Trenutna rešitev tega ne pokriva (in vseh zahtev za GDPR).
 
 ## Faze projekta
 Projekt je razdeljen na naslednje faze:
@@ -23,3 +29,5 @@ Projekt je razdeljen na naslednje faze:
 - omogočiti vpogled, izbris in nadzor podatkov
 - izboljšati varnost shranjevanja dokumentov
 - zagotoviti sledljivost dostopov do vlog
+
+Vsaka težava je umeščena v ustrezno fazo glede na stanje obravnave.
