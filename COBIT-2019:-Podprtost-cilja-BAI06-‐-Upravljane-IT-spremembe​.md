@@ -4,9 +4,8 @@
 
 Stopnja podpore v GitHubu: **delna**
 
-GitHub omogoča obravnavo preko Issue-jev kjer se zahteve shranjujejo, razvščajo s pomočjo labelov in dodeljujejo odgovornim osebam in razporerajo v mejnike. (Issues, Label, Assignees, Milestone).
-
-Podpora je delna saj kljub tem funkcionalnostim nima direktne potrditve dejanskega procesa.
+GitHub omogoča obravnavo zahtev preko issue‑jev, kjer se spremembe evidentirajo, razvrščajo z labeli, dodeljujejo odgovornim osebam in razporejajo v mejnike (Issues, Labels, Assignees, Milestones).
+Podpora je delna, saj GitHub ne omogoča formalnega procesa potrjevanja sprememb.
 
 
 _**BAI06.02 - Manage emergency changes**_
@@ -14,7 +13,7 @@ _**(upravljanje nujnih sprememb)**_
 
 Stopnja podpora v GitHubu: **visoka**
 
-GitHub omogoča da lahko nujne spremembe označimo po meri (npr. nujno, visoka prioriteta) in jih dokumentiramo. Zagotavlja tudi sledljivost in časovne zapise, zato GitHub to prakso podpira visoko.
+GitHub omogoča označevanje nujnih sprememb z ustreznimi labeli (npr. nujno, visoka prioriteta) ter njihovo dokumentiranje. Zagotavlja tudi sledljivost in časovne zapise, zato to prakso podpira v veliki meri.
 
 
 _**BAI06.03 - Track and report change status**_
@@ -30,7 +29,7 @@ _**(zapiranje in dokumentiranje sprememb)**_
 
 Stopnja podpore: **visoka**
 
-GitHub učinkovito podpira zapiranje in dokumentiranje z zaprtjem težav, uporabo komentarjev in Wiki dokumentacije. Skozi življenjski cikel lahko spremljamo zgodovino sprememb in časovne zapise.
+GitHub učinkovito podpira zapiranje in dokumentiranje sprememb z zaprtjem issue‑jev, uporabo komentarjev in Wiki dokumentacije. Omogočeno je tudi spremljanje zgodovine sprememb in časovnih zapisov.
 
 
 
