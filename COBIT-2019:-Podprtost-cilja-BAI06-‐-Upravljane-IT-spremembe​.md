@@ -9,7 +9,7 @@ Podpora je delna, saj GitHub ne omogoča formalnega procesa potrjevanja sprememb
 
 
 
-_**BAI06.02 - Manage emergency changes**_
+### _**BAI06.02 - Manage emergency changes**_
 _**(upravljanje nujnih sprememb)**_
 
 Stopnja podpora v GitHubu: **VISOKA**
@@ -18,7 +18,7 @@ _Razlaga:_ GitHub omogoča označevanje nujnih sprememb z ustreznimi labeli (npr
 
 
 
-_**BAI06.03 - Track and report change status**_
+### _**BAI06.03 - Track and report change status**_
 _**(spremljanje in poročanje o stanju sprememb)**_
 
 Stopnja podpore: **VISOKA**
@@ -27,7 +27,7 @@ _Razlaga:_ GitHub to prakso podpira zelo dobro saj "Project boards" omogočajo j
 
 
 
-_**BAI06.04 - Close and document the changes**_
+### _**BAI06.04 - Close and document the changes**_
 _**(zapiranje in dokumentiranje sprememb)**_
 
 Stopnja podpore: **VISOKA**
