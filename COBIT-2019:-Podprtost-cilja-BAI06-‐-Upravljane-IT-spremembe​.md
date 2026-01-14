@@ -4,7 +4,7 @@
 
 Stopnja podpore v GitHubu: **DELNA**
 
-Razlaga: GitHub omogoča obravnavo zahtev preko issue‑jev, kjer se spremembe evidentirajo, razvrščajo z labeli, dodeljujejo odgovornim osebam in razporejajo v mejnike (Issues, Labels, Assignees, Milestones).
+_Razlaga:_ GitHub omogoča obravnavo zahtev preko issue‑jev, kjer se spremembe evidentirajo, razvrščajo z labeli, dodeljujejo odgovornim osebam in razporejajo v mejnike (Issues, Labels, Assignees, Milestones).
 Podpora je delna, saj GitHub ne omogoča formalnega procesa potrjevanja sprememb.
 
 
@@ -14,7 +14,7 @@ _**(upravljanje nujnih sprememb)**_
 
 Stopnja podpora v GitHubu: **VISOKA**
 
-Razlaga: GitHub omogoča označevanje nujnih sprememb z ustreznimi labeli (npr. nujno, visoka prioriteta) ter njihovo dokumentiranje. Zagotavlja tudi sledljivost in časovne zapise, zato to prakso podpira v veliki meri.
+_Razlaga:_ GitHub omogoča označevanje nujnih sprememb z ustreznimi labeli (npr. nujno, visoka prioriteta) ter njihovo dokumentiranje. Zagotavlja tudi sledljivost in časovne zapise, zato to prakso podpira v veliki meri.
 
 
 
@@ -23,7 +23,7 @@ _**(spremljanje in poročanje o stanju sprememb)**_
 
 Stopnja podpore: **VISOKA**
 
-Razlaga: GitHub to prakso podpira zelo dobro saj "Project boards" omogočajo jasno spremljanje stanja sprememb, statusi težav in mejniki pa omogočajo poročanje o napredku in stanju sprememb.
+_Razlaga:_ GitHub to prakso podpira zelo dobro saj "Project boards" omogočajo jasno spremljanje stanja sprememb, statusi težav in mejniki pa omogočajo poročanje o napredku in stanju sprememb.
 
 
 
@@ -32,7 +32,7 @@ _**(zapiranje in dokumentiranje sprememb)**_
 
 Stopnja podpore: **VISOKA**
 
-Razlaga: GitHub učinkovito podpira zapiranje in dokumentiranje sprememb z zaprtjem issue‑jev, uporabo komentarjev in Wiki dokumentacije. Omogočeno je tudi spremljanje zgodovine sprememb in časovnih zapisov.
+_Razlaga: _GitHub učinkovito podpira zapiranje in dokumentiranje sprememb z zaprtjem issue‑jev, uporabo komentarjev in Wiki dokumentacije. Omogočeno je tudi spremljanje zgodovine sprememb in časovnih zapisov.
 
 
 
