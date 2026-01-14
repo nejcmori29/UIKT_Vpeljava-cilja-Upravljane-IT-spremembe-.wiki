@@ -1,6 +1,6 @@
 # Katere prakse cilja BAI06 so podprte s storitvijo GitHub in v kolikšni meri so podprti?
-_### BAI06.01 - Evaluate, prioritize and authorize change requests_
-_### (ocenjevanje, prioritizacija in odobritev zahtev za spremembe)_
+###BAI06.01 - Evaluate, prioritize and authorize change requests
+###(ocenjevanje, prioritizacija in odobritev zahtev za spremembe)
 
 Stopnja podpore v GitHubu: **delna**
 
