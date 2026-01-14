@@ -18,7 +18,7 @@ Projekt je razdeljen na naslednje faze:
 5. Pregled skladnosti  
 6. DONE – Zaključeno  
 
-**Cilji nadgradnje**
+## Cilji nadgradnje
 - zagotoviti zakonito obdelavo osebnih podatkov
 - omogočiti vpogled, izbris in nadzor podatkov
 - izboljšati varnost shranjevanja dokumentov
