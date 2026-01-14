@@ -35,3 +35,20 @@ GitHub učinkovito podpira zapiranje in dokumentiranje z zaprtjem težav, uporab
 
 
 # Katere metrike cilja BAI06 so na storitvi GitHub podpre samodejno?
+
+_**Metrike katere so samodejno podprte:**_
+**1. Število zahtev za spremembe**
+- GitHub samodejno beleži št. težav (odprtih in zaprtih), kar pomeni da podpira št. zahtev za spremembe.
+
+**2. Starost zahtev za spremembe**
+- Vsaka težava ima datum ustvarjanja in zaprtja, s tem lahko računamo starost zahtev za spremembe.
+
+**3. Status sprememb**
+- GitHub samodejno vodi stanja (open, closed) in pa s pomočjo naših faz (za obravnat, v obravnavi, že obravnano).
+
+**4. Napredek po mejnikih**
+- Mejniki prikazujejo odstotek zaključenih težav in prestoale odprte, kar nam poda % že razrešenih.
+
+**5. Sledljivost sprememb**
+- GitHub samodejno beleži: časovne zapise, komentarje, zgodovino sprememb kar podpira metriko sledenja in poročanja o stanju sprememb.
+
