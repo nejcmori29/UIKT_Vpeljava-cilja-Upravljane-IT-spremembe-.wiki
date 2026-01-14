@@ -9,7 +9,7 @@ GitHub omogoča obravnavo preko Issue-jev kjer se zahteve shranjujejo, razvšča
 Podpora je delna saj kljub tem funkcionalnostim nima direktne potrditve dejanskega procesa.
 
 
-_**"BAI06.02 - Manage emergency changes"**_
+_**BAI06.02 - Manage emergency changes**_
 _**(upravljanje nujnih sprememb)**_
 
 Stopnja podpora v GitHubu: **visoka**
@@ -17,7 +17,7 @@ Stopnja podpora v GitHubu: **visoka**
 GitHub omogoča da lahko nujne spremembe označimo po meri (npr. nujno, visoka prioriteta) in jih dokumentiramo. Zagotavlja tudi sledljivost in časovne zapise, zato GitHub to prakso podpira visoko.
 
 
-_**"BAI06.03 - Track and report change status"**_
+_**BAI06.03 - Track and report change status**_
 _**(spremljanje in poročanje o stanju sprememb)**_
 
 Stopnja podpore: **visoka**
@@ -25,7 +25,7 @@ Stopnja podpore: **visoka**
 GitHub to prakso podpira zelo dobro saj "Project boards" omogočajo jasno spremljanje stanja sprememb, statusi težav in mejniki pa omogočajo poročanje o napredku in stanju sprememb.
 
 
-_**"BAI06.04 - Close and document the changes"**_
+_**BAI06.04 - Close and document the changes**_
 _**(zapiranje in dokumentiranje sprememb)**_
 
 Stopnja podpore: **visoka**
